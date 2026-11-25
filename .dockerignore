@@ -1,0 +1,5 @@
+Alzheimer_mri_dataset/
+.git/
+__pycache__/
+*.pyc
+artifacts/splits.csv

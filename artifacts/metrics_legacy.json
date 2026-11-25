@@ -1,0 +1,61 @@
+{
+  "test_source": "LEGACY random 20% split (leaky: ~93% of these images have a near-duplicate in train)",
+  "n_test": 8000,
+  "accuracy": 0.9919,
+  "balanced_accuracy": 0.9919,
+  "macro_f1": 0.9919,
+  "roc_auc_ovr": null,
+  "confusion_matrix": [
+    [
+      1953,
+      46,
+      1,
+      0
+    ],
+    [
+      4,
+      1996,
+      0,
+      0
+    ],
+    [
+      9,
+      5,
+      1986,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2000
+    ]
+  ],
+  "report": {
+    "NonDemented": {
+      "precision": 0.9934,
+      "recall": 0.9765,
+      "f1-score": 0.9849,
+      "support": 2000
+    },
+    "VeryMildDemented": {
+      "precision": 0.9751,
+      "recall": 0.998,
+      "f1-score": 0.9864,
+      "support": 2000
+    },
+    "MildDemented": {
+      "precision": 0.9995,
+      "recall": 0.993,
+      "f1-score": 0.9962,
+      "support": 2000
+    },
+    "ModerateDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2000
+    }
+  },
+  "leaky": true
+}
