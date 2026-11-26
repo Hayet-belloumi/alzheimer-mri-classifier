@@ -1,0 +1,11 @@
+{
+  "model_path": "/content/drive/MyDrive/alzheimer_artifacts/model.keras",
+  "class_names": [
+    "NonDemented",
+    "VeryMildDemented",
+    "MildDemented",
+    "ModerateDemented"
+  ],
+  "img_size": 224,
+  "preprocessing": "in_model"
+}
