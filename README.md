@@ -61,14 +61,16 @@ Training: 3 head epochs + 8 fine-tuning epochs on a Tesla T4 (~15 min).
 
 The dataset is **not included** in this repository (≈40,000 images).
 
-1. 1. Download an augmented Alzheimer MRI dataset (4 classes) from Kaggle, e.g. derived from [Alzheimer's Dataset (4 class of images)](https://www.kaggle.com/datasets/tourist55/alzheimers-dataset-4-class-of-images), and organize it as below.
+1. Download an augmented Alzheimer MRI dataset (4 classes) from Kaggle, e.g. [Augmented Alzheimer MRI Dataset](https://www.kaggle.com/datasets/uraninjo/augmented-alzheimer-mri-dataset).
 2. Extract it at the project root so the structure is:
 
-    Alzheimer_mri_dataset/
-    ├── MildDemented/
-    ├── ModerateDemented/
-    ├── NonDemented/
-    └── VeryMildDemented/
+```
+Alzheimer_mri_dataset/
+├── MildDemented/
+├── ModerateDemented/
+├── NonDemented/
+└── VeryMildDemented/
+```
 
 3. Then run `python split.py` (see Quickstart below).
    
