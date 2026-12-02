@@ -41,6 +41,10 @@ dashboard for prediction and **Grad-CAM** explainability.
 | Legacy model, random 80/20 split | 99.2% | 99.2% | 0.992 | – |
 | **v2 pipeline, group-aware test split** (6,958 images) | **67.5%** | **72.8%** | **0.707** | **0.898** |
 
+![Confusion matrix](confusion_matrix.png)
+
+![Training curves](training_curves.png)
+
 The legacy 99% score was **inflated by data leakage** (~93% of validation images had a near-duplicate
 in training). The v2 numbers are measured on scan groups never seen during training: lower, but honest.
 Most errors are between adjacent stages (VeryMild / Mild), the clinically hardest distinction.
